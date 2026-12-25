@@ -1,4 +1,4 @@
-# Ditto
+# ditto
 
 A single-file Agent Skill that drafts emails, messages, and posts in your voice.
 
@@ -6,7 +6,7 @@ Works with **OpenCode**, **Claude Code**, **Cursor**, and any agent that reads `
 
 ---
 
-## How It Works
+## how It Works
 
 Most AI email drafts are too long, padded with corporate filler, and sound nothing like the person sending them. Telling the model *"casual, direct, and warm"* does not fix that because adjectives cannot be checked.
 
@@ -21,7 +21,7 @@ Heavy stylometry tools work, but they bring Python environments, mailbox exports
 
 ---
 
-## Quick Start
+## quick Start
 
 ### Option 1: Let the agent onboard you
 
@@ -35,13 +35,13 @@ Set up ditto. Ask me the four setup questions. If I have a mail tool connected, 
 
 The skill sees the placeholders, asks four questions, fills the file, and shows you the result. If your agent has a mail tool (for example Gmail through MCP), it asks for permission before reading mail and lets you pick which messages to use. Without a mail tool, you paste the examples yourself.
 
-### Option 2: Fill it in by hand
+### option 2: Fill it in by hand
 
 Fill in the bracketed placeholders in `SKILL.md`.
 
 ---
 
-## Structure
+## structure
 
 ```text
 ditto/
@@ -53,7 +53,7 @@ ditto/
 
 ---
 
-## Related Skills
+## related Skills
 
 Ditto works on its own. These skills cover jobs outside correspondence:
 
