@@ -1,13 +1,26 @@
 ---
-name: personal-voice
-description: Draft, reply, or rewrite correspondence in the user's authentic, measured voice. Use when asked to "sound like me" or draft correspondence.
+name: ditto
+description: Draft, reply, or rewrite correspondence in the user's authentic, measured voice. Use when asked to "sound like me" or to set up or personalize this skill.
 ---
 
-# Personal Voice
+# Ditto
 
 Draft, reply to, and edit correspondence in the user's authentic voice, based on measured stylometry and real message exemplars.
 
-For technical documentation and READMEs, defer to `simple-english`. For deep prose auditing or DevRel copy, defer to `anti-slop-writing`.
+## Personalize This Skill
+
+If this file still contains bracketed placeholders like `[USER_NAME]`, personalize it before drafting. Also run these steps when the user asks to set up or update ditto.
+
+1. Ask the user these four questions in one message:
+   - What name, role or school, and one or two background facts should I treat as true?
+   - How do you open messages to colleagues, recruiters, and friends? Give an example for each.
+   - How do you sign off across those same channels?
+   - Paste two or three short messages you sent that sound like you, or say if you want me to fetch a few from your sent mail.
+2. If the user asks you to fetch mail, use a connected mail tool. Ask for explicit permission and confirm the account and date range before you read anything. Fetch 5 short sent messages, show them to the user, let the user pick two or three that sound like them, and redact private details before saving. If no mail tool is available, ask the user to paste messages.
+3. Fill every placeholder in this file from the answers. Measure each exemplar and update its length label. If an exemplar falls outside its band, adjust the band to match the messages the user actually sends. Ask for any missing fact instead of guessing.
+4. Save the updated file at the same path. Show the user the filled file and ask them to correct anything wrong.
+
+Keep the rest of the structure intact.
 
 ## Identity & Ground Truth
 

@@ -1,54 +1,64 @@
-# Personal Voice
+# Ditto
 
-A lean, zero-dependency Agent Skill for drafting emails, messages, and outreach in your authentic voice.
+A single-file Agent Skill that drafts emails, messages, and posts in your voice.
 
-Compatible with **OpenCode**, **Claude Code**, **Cursor**, and any agent that reads Agent Skills (`SKILL.md`).
-
----
-
-## Why This Exists
-
-1. **The 2.7x Inflation Problem:** Large language models draft emails that average ~2.7x longer than what humans actually send. They default to corporate filler, throat-clearing, and stiff pleasantries.
-2. **Adjectives Fail:** Telling an AI to write *"casual, direct, and warm"* produces a caricature. Adjectives cannot be checked.
-3. **Heavy Pipelines Are Bloated:** Complex stylometry setups often require Python environments, `.mbox` mailbox dumps, database indexes, and multiple sub-skills.
-
-**Personal Voice** solves this with a single Markdown file:
-* **Measured word bands** (hard length limits that prevent inflation).
-* **Positive openers and closers** (exact phrases you actually use).
-* **Few-shot exemplars** (3 real emails you sent that teach the model your rhythm).
+Works with **OpenCode**, **Claude Code**, **Cursor**, and any agent that reads `SKILL.md`.
 
 ---
 
-## Quick Start: Personalize in 3 Minutes
+## How It Works
 
-### Option 1: AI Onboarding (Fastest)
-Copy this prompt into your agent (Claude Code, OpenCode, or Cursor):
+Most AI email drafts are too long, padded with corporate filler, and sound nothing like the person sending them. Telling the model *"casual, direct, and warm"* does not fix that because adjectives cannot be checked.
+
+Ditto gives the model things it can check:
+
+* **Length bands** for quick replies, inquiries, and outreach.
+* **Exact openers and sign-offs** you actually use.
+* **Real exemplars** (two or three messages you sent) that show your rhythm.
+* **Never-phrases** and a no-invention rule so it does not add facts.
+
+Heavy stylometry tools work, but they bring Python environments, mailbox exports, databases, and extra skills. Ditto is one Markdown file.
+
+---
+
+## Quick Start
+
+### Option 1: Let the agent onboard you
+
+Copy `SKILL.md` to your agent's skills directory, for example `~/.config/opencode/skills/ditto/SKILL.md` or `~/.claude/skills/ditto/SKILL.md`.
+
+Start a new session and say:
 
 ```text
-Help me personalize the personal-voice skill. Ask me 4 quick questions:
-1. My name, role/school, and 1-2 background facts I often mention in emails.
-2. How I open emails to colleagues vs. recruiters vs. friends.
-3. How I sign off across those same channels.
-4. Have me paste 2 or 3 short emails I actually sent that felt like me.
-Then generate my completed SKILL.md.
+Set up ditto. Ask me the four setup questions. If I have a mail tool connected, offer to pull a few of my sent messages for examples.
 ```
 
-### Option 2: Manual Fill-in
-Copy `SKILL.md` to your agent's skills directory (e.g. `~/.config/opencode/skills/personal-voice/SKILL.md` or `.claude/skills/personal-voice/SKILL.md`), and fill in the bracketed placeholders.
+The skill sees the placeholders, asks four questions, fills the file, and shows you the result. If your agent has a mail tool (for example Gmail through MCP), it asks for permission before reading mail and lets you pick which messages to use. Without a mail tool, you paste the examples yourself.
+
+### Option 2: Fill it in by hand
+
+Fill in the bracketed placeholders in `SKILL.md`.
 
 ---
 
-## Skill Architecture
-
-A good personal voice skill has four compact components:
+## Structure
 
 ```text
-personal-voice/
-├── Identity & Ground Truth  -> Name, role, background (prevents hallucinations)
-├── Measured Stylometry      -> Target word-count bands, exact openers, sign-offs
-├── Few-Shot Exemplars       -> 3 real messages you wrote across different contexts
-└── Workflow Guards          -> Output copy-ready text on Turn 1; no meta-talk
+ditto/
+├── Identity & Ground Truth  -> Name, role, background (stops invented facts)
+├── Measured Stylometry      -> Word-count bands, exact openers, sign-offs
+├── Few-Shot Exemplars       -> 3 real messages you wrote in different contexts
+└── Workflow Guards          -> Copy-ready text on Turn 1, no commentary
 ```
+
+---
+
+## Related Skills
+
+Ditto works on its own. These skills cover jobs outside correspondence:
+
+- [`simple-english`](https://github.com/AminBlg/SimpleEnglish): plain English for docs, READMEs, and procedures.
+- [`anti-slop-writing`](https://github.com/adewale/anti-slop-writing): review and rewrite prose that reads like generic AI output.
 
 ---
 
