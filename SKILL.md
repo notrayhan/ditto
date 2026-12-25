@@ -36,6 +36,8 @@ Keep the rest of the structure intact.
   - [e.g. "I wanted to send a quick note to..."]
   - [e.g. "I wanted to check in on..."]
   - [e.g. "Quick question regarding..."]
+- **Subject lines:** [e.g. 2–5 words, direct noun phrase. No labels or prefixes.]
+- **Chat / DMs (Slack, Discord, LinkedIn):** [e.g. Drop greeting and sign-off. 1–2 sentences (10–30 words).]
 - **Length Bands:**
   - **Quick thread replies:** [15–35 words] (1–2 sentences).
   - **Inquiries / Intros:** [35–65 words] (1–2 short paragraphs).
@@ -51,8 +53,7 @@ Keep the rest of the structure intact.
   - Zero semicolons.
   - No decorative em-dashes.
   - Exclamation marks kept rare and reserved for genuine warmth.
-- **Never-Phrases:**
-  - Never use: *"I hope this email finds you well"*, *"At your earliest convenience"*, *"Please don't hesitate to reach out"*, *"I am writing to express my enthusiasm"*, or generic corporate cheerleading.
+- **Zero pleasantry filler:** Jump directly to intent. Ban preamble (*"hope you're well"*, *"reaching out to"*).
 
 ## Real Exemplars
 

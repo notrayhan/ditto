@@ -15,7 +15,7 @@ Ditto gives the model things it can check:
 * **Length bands** for quick replies, inquiries, and outreach.
 * **Exact openers and sign-offs** you actually use.
 * **Real exemplars** (two or three messages you sent) that show your rhythm.
-* **Never-phrases** and a no-invention rule so it does not add facts.
+* **No pleasantry filler** and a no-invention rule so it avoids fluff and hallucination.
 
 Heavy stylometry tools work, but they bring Python environments, mailbox exports, databases, and extra skills. Ditto is one Markdown file.
 
