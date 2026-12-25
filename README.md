@@ -35,7 +35,7 @@ Set up ditto. Ask me the four setup questions. If I have a mail tool connected, 
 
 The skill sees the placeholders, asks four questions, fills the file, and shows you the result. If your agent has a mail tool (for example Gmail through MCP), it asks for permission before reading mail and lets you pick which messages to use. Without a mail tool, you paste the examples yourself.
 
-### option 2: Fill it in by hand
+### Option 2: Fill it in by hand
 
 Fill in the bracketed placeholders in `SKILL.md`.
 
