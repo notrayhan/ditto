@@ -6,7 +6,7 @@ Works with **OpenCode**, **Claude Code**, **Cursor**, and any agent that reads `
 
 ---
 
-## how It Works
+## how it works
 
 Most AI email drafts are too long, padded with corporate filler, and sound nothing like the person sending them. Telling the model *"casual, direct, and warm"* does not fix that because adjectives cannot be checked.
 
@@ -21,7 +21,7 @@ Heavy stylometry tools work, but they bring Python environments, mailbox exports
 
 ---
 
-## quick Start
+## quick start
 
 ### Option 1: Let the agent onboard you
 
@@ -53,7 +53,7 @@ ditto/
 
 ---
 
-## related Skills
+## related skills
 
 Ditto works on its own. These skills cover jobs outside correspondence:
 
