@@ -1,6 +1,6 @@
 # ditto
 
-A single-file Agent Skill that drafts emails, messages, and posts in your voice.
+A skill that drafts emails, messages, and posts in your voice.
 
 Works with **OpenCode**, **Claude Code**, **Cursor**, and any agent that reads `SKILL.md`.
 
