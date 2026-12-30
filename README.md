@@ -65,3 +65,7 @@ Ditto works on its own. These skills cover jobs outside correspondence:
 ## license
 
 MIT License. Free to use, share, and adapt.
+
+---
+
+AI assistance was used during development of this project.
